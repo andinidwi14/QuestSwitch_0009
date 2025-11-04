@@ -17,6 +17,9 @@ public class tugasweek6 {
        System.out.print("masukkan rekayasa perangkat lunak");
         rpl = input.nextDouble(); 
 
+        double rataRata = (strukturData+pemrogramanBO+basisData+algo+rpl)/5;
+        double ipk = (rataRata/100)*4;
+
 
     }
 }
