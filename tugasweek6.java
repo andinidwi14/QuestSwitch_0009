@@ -6,7 +6,7 @@ public class tugasweek6 {
 
         double strukturData, pemrogramanBO, basisData, algo, rpl;
 
-        System.out.print("masukkan nillai struktur data:");
+        System.out.print("masukkan nilai struktur data:");
         strukturData = input.nextDouble();
         System.out.print("masukkan nilai pemrograman berorientasi objek:");
         pemrogramanBO = input.nextDouble();
@@ -81,7 +81,9 @@ public class tugasweek6 {
                 default:
                     break;
             }
-
+            input.close();
+        }else {
+            System.out.println("Tidak Memenuhi Syarat Menjadi Asdos");
         }
 
     }
