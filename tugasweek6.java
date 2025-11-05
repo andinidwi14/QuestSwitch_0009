@@ -32,7 +32,23 @@ public class tugasweek6 {
         } else {
             predikat = "C";
         }
-
+        if(predikat.equals("A") || predikat.equals("AB")){
+            System.out.println("selamat anda lulus memenuhi persyaratan asdos");
+            System.out.println("pilih salah satu matkul yang anda daftar menjadi asdos ");
+            System.out.println("1. Struktur data");
+            System.out.println("2. Pemrograman Berorientasi Dasar");
+            System.out.println("3. Basis Data");
+            System.out.println("4. Algoritma dan Pemrograman");
+            System.out.println("5. Rekayasa Perangkat Lunak");
+            switch (predikat) {
+                case value:
+                    
+                    break;
+            
+                default:
+                    break;
+            }
+        }
 
     }
 }
