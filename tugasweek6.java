@@ -6,15 +6,15 @@ public class tugasweek6 {
 
        double strukturData, pemrogramanBO, basisData, algo, rpl;
 
-       System.out.print("masukkan struktur data:");
+       System.out.print("masukkan nillai struktur data:");
         strukturData = input.nextDouble(); 
-       System.out.print("masukkan pemrograman berorientasi objek:");
+       System.out.print("masukkan nilai pemrograman berorientasi objek:");
         pemrogramanBO = input.nextDouble(); 
-       System.out.print("masukkan basis data:");
+       System.out.print("masukkan nilai basis data:");
         basisData = input.nextDouble(); 
-       System.out.print("masukkan algoritma dan pemrograman:");
+       System.out.print("masukkan nilai algoritma dan pemrograman:");
         algo = input.nextDouble(); 
-       System.out.print("masukkan rekayasa perangkat lunak:");
+       System.out.print("masukkan nilai rekayasa perangkat lunak:");
         rpl = input.nextDouble(); 
 
         double rataRata = (strukturData+pemrogramanBO+basisData+algo+rpl)/5;
